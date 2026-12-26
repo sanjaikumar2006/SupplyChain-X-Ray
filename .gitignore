@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+*.db
+*.sqlite3
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Environment & Secrets
+.env
+.env.local
+
+# Generated ML models & reports
+ml_models/*.joblib
+ml_models/*.json
+reports/*.pdf
+reports/*.csv
+reports/*.xlsx
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
